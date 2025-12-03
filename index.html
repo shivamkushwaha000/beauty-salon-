@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam's Beauty Salon</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffafc;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      margin-top: 0.5rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 2rem;
+    }
+    h2 {
+      text-align: center;
+      color: #ff6f91;
+      margin-bottom: 1rem;
+    }
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      text-align: center;
+      padding: 1rem;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #ff6f91;
+    }
+    /* Booking */
+    .booking {
+      background: #ffe0f0;
+      border-radius: 10px;
+      padding: 2rem;
+      text-align: center;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      text-align: left;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 0.7rem;
+      margin: 0.5rem 0;
+      border: 2px solid #ff6f91;
+      border-radius: 5px;
+    }
+    form button {
+      background: #ff6f91;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    form button:hover {
+      background: #e85c7f;
+    }
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    /* Photo Showcase */
+    .photos {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .photos img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #ff6f91;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💖 Shivam's Beauty Salon</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Online</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#photos">Photos</a>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>🌸 Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1589987601083-6a1f3a2a7f9d" alt="Facial">
+        <h3>Facial Treatments</h3>
+        <p>Rejuvenating facials to refresh and hydrate your skin.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1596464716127-9f9a6f0e8f3f" alt="Hair Styling">
+        <h3>Hair Styling</h3>
+        <p>Trendy cuts, coloring, and styling for every occasion.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177522-432c9d6e8f3f" alt="Spa">
+        <h3>Spa & Massage</h3>
+        <p>Relaxing massages and spa therapies to relieve stress.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking">
+    <h2>📅 Book Your Appointment</h2>
+    <form onsubmit="event.preventDefault(); alert('Thank you! Your appointment is booked.');">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="date" required>
+      <select required>
+        <option value="">Select Service</option>
+        <option>Facial Treatments</option>
+        <option>Hair Styling</option>
+        <option>Spa & Massage</option>
+      </select>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>📸 Before & After Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1604908177522-432c9d6e8f3f" alt="Before After 1" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1596464716127-9f9a6f0e8f3f" alt="Before After 2" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1589987601083-6a1f3a2a7f9d" alt="Before After 3" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="Before After 4" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Photo Showcase Section -->
+  <section id="photos">
+    <h2>🌟 Featured Photos</h2>
+    <div class="photos">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Salon Interior">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Client Styling">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Beauty Products">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Shivam's Beauty Salon | Glow with Confidence ✨</p>
+    <p>📍 Modinagar, UP | 📞 +91-9876543210</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">WhatsApp</a>
+    </p>
+  </footer>
+</body>
+</html>
